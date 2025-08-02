@@ -1,0 +1,13 @@
+<web-app>
+	<welcome-file-list>
+		<welcome-file>signup.jsp</welcome-file>
+	</welcome-file-list>
+	<servlet>
+		<servlet-name>register1</servlet-name>
+		<servlet-class>user.RegisterExample</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>register1</servlet-name>
+		<url-pattern>/register1</url-pattern>
+	</servlet-mapping>
+</web-app>
